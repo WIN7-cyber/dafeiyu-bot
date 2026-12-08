@@ -2,6 +2,9 @@
 
 Windows x64 的 QQ 陪伴机器人整合包：AstrBot + NapCat + 8 页本机控制台 + 发布agent（小红书/B站）+ gpt-image + bili-cli + 3 个 DSH 插件 + ffmpeg。
 
+<img width="1549" height="1050" alt="ad98e47613608eda9ab27761817c8aee" src="https://github.com/user-attachments/assets/ff1880af-4270-4902-b75d-6a88f5b61dd4" />
+
+
 ## 下载与安装
 
 - 打开本仓库的 **Releases**，下载 大肥鱼Bot安装包-v2.0-全功能.zip（约 291 MB）。
